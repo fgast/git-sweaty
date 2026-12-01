@@ -45082,5 +45082,18 @@
     "start_date_local": "2026-11-29T07:38:06Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 30404.0,
+    "elevation_gain": 0.0,
+    "id": "21180466593",
+    "moving_time": 3002.0,
+    "name": "Abendradfahrt",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-11-30T19:42:57Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]

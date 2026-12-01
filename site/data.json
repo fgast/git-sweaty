@@ -31211,6 +31211,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21161761178",
       "year": 2026
+    },
+    {
+      "date": "2026-11-30",
+      "hour": 19,
+      "name": "Abendradfahrt",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21180466593",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -53309,6 +53318,15 @@
           "distance": 40337.1,
           "elevation_gain": 0.0,
           "moving_time": 3785.0
+        },
+        "2026-11-30": {
+          "activity_ids": [
+            "21180466593"
+          ],
+          "count": 1,
+          "distance": 30404.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3002.0
         }
       },
       "Run": {
@@ -55487,7 +55505,7 @@
       }
     }
   },
-  "generated_at": "2026-11-29T21:58:43.831089+00:00",
+  "generated_at": "2026-12-01T05:19:04.790498+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/22249770",
   "repo": "fgast/git-sweaty",
