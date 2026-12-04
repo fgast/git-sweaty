@@ -31238,6 +31238,24 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21206280768",
       "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 18,
+      "name": "Abendlauf",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21217035022",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 18,
+      "name": "Abendradfahrt",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21229070818",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -53345,6 +53363,15 @@
           "distance": 30404.0,
           "elevation_gain": 0.0,
           "moving_time": 3002.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "21229070818"
+          ],
+          "count": 1,
+          "distance": 36813.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3632.0
         }
       },
       "Run": {
@@ -54382,6 +54409,15 @@
           "distance": 11579.1,
           "elevation_gain": 0.0,
           "moving_time": 4204.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21217035022"
+          ],
+          "count": 1,
+          "distance": 10442.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3780.0
         }
       },
       "Swim": {
@@ -55541,7 +55577,7 @@
       }
     }
   },
-  "generated_at": "2026-12-03T16:57:46.321293+00:00",
+  "generated_at": "2026-12-04T22:15:25.269171+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/22249770",
   "repo": "fgast/git-sweaty",
