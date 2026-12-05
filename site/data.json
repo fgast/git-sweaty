@@ -31256,6 +31256,15 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21229070818",
       "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 6,
+      "name": "Lauf am Morgen",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21233828094",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -54418,6 +54427,15 @@
           "distance": 10442.0,
           "elevation_gain": 0.0,
           "moving_time": 3780.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21233828094"
+          ],
+          "count": 1,
+          "distance": 18500.0,
+          "elevation_gain": 0.0,
+          "moving_time": 7201.0
         }
       },
       "Swim": {
@@ -55577,7 +55595,7 @@
       }
     }
   },
-  "generated_at": "2026-12-04T22:15:25.269171+00:00",
+  "generated_at": "2026-12-05T22:05:18.927001+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/22249770",
   "repo": "fgast/git-sweaty",
