@@ -45186,5 +45186,18 @@
     "start_date_local": "2026-12-06T19:01:22Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 36907.0,
+    "elevation_gain": 0.0,
+    "id": "21263059084",
+    "moving_time": 3638.0,
+    "name": "Fahrt am Nachmittag",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-07T17:24:43Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
