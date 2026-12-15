@@ -45303,5 +45303,44 @@
     "start_date_local": "2026-12-13T18:52:58Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 45005.1,
+    "elevation_gain": 0.0,
+    "id": "21344252019",
+    "moving_time": 4203.0,
+    "name": "Fahrt am Nachmittag",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-14T17:05:20Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 6990.0,
+    "elevation_gain": 0.0,
+    "id": "21350573711",
+    "moving_time": 2722.0,
+    "name": "Lauf am Morgen",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-15T07:36:05Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21350892023",
+    "moving_time": 2165.0,
+    "name": "Gewichtstraining am Morgen",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-15T08:36:12Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
