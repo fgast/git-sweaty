@@ -45342,5 +45342,31 @@
     "start_date_local": "2026-12-15T08:36:12Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 14801.3,
+    "elevation_gain": 891.0,
+    "id": "21366730274",
+    "moving_time": 9088.0,
+    "name": "Traillauf zur Mittagszeit",
+    "raw_activity_type": "Run",
+    "raw_type": "TrailRun",
+    "start_date_local": "2026-12-16T12:39:37Z",
+    "type": "TrailRun",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 19311.0,
+    "elevation_gain": 0.0,
+    "id": "21368980638",
+    "moving_time": 1802.0,
+    "name": "Abendradfahrt",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-16T18:43:01Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
