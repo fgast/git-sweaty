@@ -45394,5 +45394,31 @@
     "start_date_local": "2026-12-17T17:16:12Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 36044.3,
+    "elevation_gain": 0.0,
+    "id": "21390293429",
+    "moving_time": 3734.0,
+    "name": "Fahrt am Nachmittag",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-18T17:34:21Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21390743623",
+    "moving_time": 1600.0,
+    "name": "Gewichtstraining am Abend",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-18T18:58:25Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

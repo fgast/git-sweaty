@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:28:24.565210+00:00",
+  "generated_at": "2026-12-18T19:22:19.568340+00:00",
   "years": {
     "2017": {
       "AlpineSki": {
@@ -22150,6 +22150,15 @@
           "distance": 19311.0,
           "elevation_gain": 0.0,
           "moving_time": 1802.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21390293429"
+          ],
+          "count": 1,
+          "distance": 36044.3,
+          "elevation_gain": 0.0,
+          "moving_time": 3734.0
         }
       },
       "Run": {
@@ -24394,6 +24403,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 532.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21390743623"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1600.0
         }
       },
       "Workout": {
