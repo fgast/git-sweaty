@@ -45472,5 +45472,18 @@
     "start_date_local": "2026-12-21T19:37:59Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 10250.0,
+    "elevation_gain": 0.0,
+    "id": "21428113158",
+    "moving_time": 3906.0,
+    "name": "Lauf am Morgen",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-22T07:07:53Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
