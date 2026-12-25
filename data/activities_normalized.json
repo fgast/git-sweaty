@@ -45524,5 +45524,18 @@
     "start_date_local": "2026-12-24T07:16:32Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 6307.0,
+    "elevation_gain": 18.0,
+    "id": "21460665205",
+    "moving_time": 2400.0,
+    "name": "Lauf am Morgen",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-25T07:19:21Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
