@@ -31526,6 +31526,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21460665205",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 17,
+      "name": "Lauf am Nachmittag",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21476600922",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -54869,6 +54878,15 @@
           "distance": 6307.0,
           "elevation_gain": 18.0,
           "moving_time": 2400.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21476600922"
+          ],
+          "count": 1,
+          "distance": 17005.5,
+          "elevation_gain": 0.0,
+          "moving_time": 6977.0
         }
       },
       "Swim": {
@@ -56109,7 +56127,7 @@
       }
     }
   },
-  "generated_at": "2026-12-25T20:19:59.911278+00:00",
+  "generated_at": "2026-12-26T19:13:25.122672+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/22249770",
   "repo": "fgast/git-sweaty",
