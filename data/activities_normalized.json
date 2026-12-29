@@ -45550,5 +45550,31 @@
     "start_date_local": "2026-12-26T17:02:21Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 431.0,
+    "elevation_gain": 45.0,
+    "id": "21491732376",
+    "moving_time": 609.0,
+    "name": "Wanderung am Nachmittag",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-27T13:26:16Z",
+    "type": "Hike",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 26185.0,
+    "elevation_gain": 0.0,
+    "id": "21499823977",
+    "moving_time": 2720.0,
+    "name": "Fahrt am Nachmittag",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-28T17:51:47Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
