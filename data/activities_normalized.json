@@ -45602,5 +45602,18 @@
     "start_date_local": "2026-12-30T07:21:28Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 10111.0,
+    "elevation_gain": 45.2,
+    "id": "21533812247",
+    "moving_time": 3382.0,
+    "name": "Silvesterlauf M\u00fcnchen 2026",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-31T12:46:47Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
